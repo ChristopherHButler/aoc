@@ -70,6 +70,7 @@ var Dec01 = Puzzle{
 					zeros++
 				}
 			}
+			fmt.Println("zeros: ", zeros)
 		}
 
 		fmt.Println("zeros:", zeros)
